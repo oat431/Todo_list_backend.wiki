@@ -1,5 +1,3 @@
-# DELETE method
-
 #### delete todo list by todo_no
 
 - `http://52.179.120.20:5039/api/todo/todolist/{todo_no}`
