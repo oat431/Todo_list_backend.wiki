@@ -1,6 +1,6 @@
 #### update the specific todo list 
 
-- `http://52.179.120.20:5039/api/todo/todolist/{todo_no}`
+- `http://{your_base_url}:5039/api/todo/todolist/{todo_no}`
 
    body (JSON):
 
@@ -12,7 +12,7 @@
 
 #### update the specific todo task in the todo list
 
-- `http://52.179.120.20:5039/api/todo/{todo_no}/updateTask/{task_no}`
+- `http://{your_base_url}:5039/api/todo/{todo_no}/updateTask/{task_no}`
 
    body (JSON) :
 
@@ -22,7 +22,7 @@
 
 #### update the todo task status 
 
-- `http://52.179.120.20:5039/api/todo/{todo_no}/updateStatus/{task_no}/{status}`
+- `http://{your_base_url}:5039/api/todo/{todo_no}/updateStatus/{task_no}/{status}`
 
    body (JSON) :
 
