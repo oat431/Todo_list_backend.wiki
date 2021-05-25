@@ -1,6 +1,6 @@
 #### add todo list 
 
-- `http://52.179.120.20:5039/api/todo/todolist`
+- `http://{your_base_url}:5039/api/todo/todolist`
 
   body (JSON):
 
@@ -14,7 +14,7 @@
 
 #### add todo task in the specific todo list
 
-- `http://52.179.120.20:5039/api/todo/{todo_no}/addTask`
+- `http://{your_base_url}:5039/api/todo/{todo_no}/addTask`
 
    body (JSON):
 
