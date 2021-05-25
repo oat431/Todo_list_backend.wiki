@@ -16,6 +16,9 @@
 
 - [PUT] `http://{your_base_url}:5039/api/todo/todolist/{todo_no}`
 
-- [PUT] `http://52.179.120.20:5039/api/todo/{todo_no}/updateTask/{task_no}`
+- [PUT] `http://{your_base_url}:5039/api/todo/{todo_no}/updateTask/{task_no}`
 
-- [PUT] `http://52.179.120.20:5039/api/todo/{todo_no}/updateStatus/{task_no}/{status}`
+- [PUT] `http://{your_base_url}:5039/api/todo/{todo_no}/updateStatus/{task_no}/{status}`
+
+
+provided base_url for this api 52.179.120.20
