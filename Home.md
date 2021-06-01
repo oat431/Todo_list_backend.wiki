@@ -21,6 +21,6 @@
 - [PUT] `http://{your_base_url}:5039/api/todo/{todo_no}/updateStatus/{task_no}/{status}`
 
 
-provided base_url for this API 52.179.120.20
+provided base_url for this API 167.99.64.31
 
 Here database for this project : [todoapp](https://www.dropbox.com/sh/sa8rp2pp8ahwkox/AAAAk6aMPhiBj2lbnC1yHfSaa?dl=0)
